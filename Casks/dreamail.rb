@@ -1,11 +1,11 @@
 cask "dreamail" do
-  version "0.11.1"
-  sha256 "351ff995222f5a1cb6c7b0c2016fb4baf7385bc25ac4e345bab51ba446c84118"
+  version "0.12.0"
+  sha256 "628a9a6bb0c9f2725c962a61b4e6437d66291e1ade49b9012d05e19d50feeb66"
 
   url "https://github.com/dreamail-app/dreamail/releases/download/v#{version}/DreaMail-#{version}.dmg"
   name "DreaMail"
   desc "Native client for Gmail and Google Workspace"
-  homepage "https://dreamail-app.github.io/"
+  homepage "https://dreamail.app/"
 
   auto_updates true
   depends_on arch: :arm64
