@@ -1,6 +1,6 @@
 cask "dreamail" do
-  version "0.13.2"
-  sha256 "83d1fa35a9cd77336f29759fb2ab32000311dd8e10fe4e5270f06e2226394c2b"
+  version "0.13.3"
+  sha256 "064c3bbdaa19447c5e0b56b691f1067161fd9b319ffd5ef9e92a31f2b301a318"
 
   url "https://github.com/dreamail-app/dreamail/releases/download/v#{version}/DreaMail-#{version}.dmg"
   name "DreaMail"
